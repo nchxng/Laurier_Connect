@@ -1,0 +1,34 @@
+# =============== General Ignored Files ===============
+.DS_Store
+.env
+.idea/
+.vscode/
+
+# =============== Python (Backend) Specific ===============
+# Virtual environments
+venv/
+*.egg-info/
+.Python
+__pycache__/
+
+# Compiled files
+*.pyc
+
+# Database (if you use SQLite)
+*.sqlite3
+
+# =============== Node/JavaScript (Frontend) Specific ===============
+
+# Dependency directory
+frontend/node_modules/
+
+# Build output directory
+frontend/dist/
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# IDEs and other ignored files
+.cache
